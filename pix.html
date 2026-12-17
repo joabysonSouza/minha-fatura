@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagamento via Pix</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pix.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Minha Fatura">
+        Minha<span>Fatura</span><span class="brand-spark" aria-hidden="true"></span>
+      </a>
+    </header>
+
+    <main class="pix-content">
+      <section id="pix-payment" class="pix-card" aria-labelledby="pix-title">
+        <h1 id="pix-title">Pagamento via Pix</h1>
+        <p class="pix-lead">Escolha uma das opções abaixo para concluir o pagamento da sua fatura.</p>
+
+        <div class="pix-options">
+          <section class="pix-option" aria-labelledby="qr-title">
+            <span class="option-number" aria-hidden="true">1</span>
+            <h2 id="qr-title">Pague com QR Code</h2>
+            <p>Abra o app do seu banco, selecione <strong>Ler QR Code</strong> e aponte a câmera para o código exibido na tela.</p>
+            <p class="pix-hint">Use outro celular ou dispositivo para ler este QR Code.</p>
+            <img id="pix-qrcode" alt="QR Code Pix para pagamento" />
+          </section>
+
+          <section class="pix-option" aria-labelledby="copy-title">
+            <span class="option-number" aria-hidden="true">2</span>
+            <h2 id="copy-title">Use o Pix Copia e Cola</h2>
+            <p>No app do banco, escolha Pix Copia e Cola, cole o código e confirme os dados do pagamento.</p>
+            <label class="visually-hidden" for="pix-copia-cola">Código Pix Copia e Cola</label>
+            <textarea id="pix-copia-cola" readonly aria-describedby="copy-hint"></textarea>
+            <p id="copy-hint" class="pix-hint">Toque no botão para copiar o código.</p>
+            <button type="button" id="copy-pix" class="continue">Copiar código Pix</button>
+          </section>
+        </div>
+      </section>
+
+      <section id="payment-success" class="pix-card payment-result" hidden>
+        <h1>Pagamento realizado!</h1>
+        <p>Seu pagamento foi confirmado com sucesso.</p>
+      </section>
+
+      <section id="payment-finished" class="pix-card payment-result" hidden>
+        <h1>Pagamento encerrado</h1>
+        <p id="finished-message"></p>
+      </section>
+
+      <p id="pix-status" class="pix-status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="pix.js"></script>
+  </body>
+</html>

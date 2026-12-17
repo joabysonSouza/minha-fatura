@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha Fatura</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Minha Fatura">
+      Minha Claro<span class="brand-spark" aria-hidden="true"></span>
+    </a>
+    <div class="accessibility" aria-label="Acessibilidade">
+      <button type="button" aria-label="Contraste">◐</button>
+      <button type="button" aria-label="Diminuir fonte">A-</button>
+      <button type="button" aria-label="Aumentar fonte">A+</button>
+    </div>
+  </header>
+
+  <main id="inicio" class="content">
+    <section class="invoice" aria-labelledby="page-title">
+      <h1 id="page-title">Minha Fatura</h1>
+      <p class="intro">Este é um canal <strong>exclusivo para pagamento e visualização simplificada de suas faturas em aberto</strong> de forma rápida e segura, sem a necessidade de login.</p>
+      <p class="instruction">Informe o CPF, CNPJ ou celular do titular do contrato que deseja acessar.</p>
+
+      <form id="invoice-form" novalidate>
+        <fieldset class="document-types">
+          <legend class="visually-hidden">Tipo de identificação</legend>
+          <label><input type="radio" name="tipo" value="documento" checked> <span>CPF ou CNPJ</span></label>
+          <label><input type="radio" name="tipo" value="celular"> <span>Celular</span></label>
+        </fieldset>
+
+        <label class="visually-hidden" for="identificacao">CPF, CNPJ ou celular</label>
+        <input class="number-input" id="identificacao" name="identificacao" type="tel" placeholder="Digite o CPF ou CNPJ" autocomplete="off" inputmode="numeric" aria-describedby="validation-message">
+        <button class="continue" type="submit">Continuar</button>
+        <p id="validation-message" class="validation-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="logged-area" aria-labelledby="logged-title">
+        <h2 id="logged-title"><span class="lock" aria-hidden="true">⌑</span> Área logada</h2>
+        <p>Acesse sua conta para consultar outras faturas e serviços.</p>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

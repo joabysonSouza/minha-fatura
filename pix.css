@@ -1,0 +1,113 @@
+.pix-content {
+  padding: 42px 20px 64px;
+}
+
+.pix-card {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  padding: 34px 40px 40px;
+  border: 1px solid #dedede;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.pix-card h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.pix-lead,
+.pix-option p,
+.payment-result p {
+  color: #343232;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.pix-lead { margin: 0 0 28px; }
+
+.pix-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pix-option {
+  position: relative;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.option-number {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: #e5251b;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pix-option h2 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.pix-option p { margin: 0 0 12px; }
+.pix-option .pix-hint { color: #666; font-size: 14px; }
+
+#pix-qrcode {
+  display: block;
+  width: min(100%, 240px);
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin: 18px auto 0;
+  padding: 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+#pix-copia-cola {
+  display: block;
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #b8b8b8;
+  border-radius: 10px;
+  background: #f7f7f7;
+  color: #242222;
+  font: 14px/1.45 Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+#copy-pix { margin-top: 2px; }
+#copy-pix:disabled { cursor: not-allowed; opacity: .55; }
+#copy-pix:focus-visible { outline: 3px solid #222; outline-offset: 3px; }
+
+.pix-status {
+  width: min(820px, 100%);
+  min-height: 24px;
+  margin: 14px auto 0;
+  color: #242222;
+  font-size: 15px;
+}
+
+.payment-result h1 { color: #242222; }
+.payment-result p { margin-bottom: 0; }
+
+@media (max-width: 700px) {
+  .pix-content { padding: 28px 16px 48px; }
+  .pix-card { padding: 26px 20px; }
+  .pix-card h1 { font-size: 28px; }
+  .pix-options { grid-template-columns: 1fr; }
+  .pix-option { padding: 20px; }
+}
